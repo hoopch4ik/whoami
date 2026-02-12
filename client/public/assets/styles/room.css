@@ -1,0 +1,127 @@
+
+#room {
+    height: inherit;
+}
+
+#room > header {
+    display: flex;
+    gap: 12px;
+    padding: 10px;
+    flex-wrap: wrap;
+}
+
+
+/* Info panel styles */
+.info-panel {
+    background-color: #252525;
+    border-radius: 10px;
+    padding: 18px;
+    margin-bottom: 25px;
+    border: 1px solid #333333;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
+}
+
+.info-text {
+    margin: 10px 0;
+    font-size: 16px;
+    color: #e0e0e0;
+}
+
+/* Game container styles */
+.game-container {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+
+
+
+
+.playerItem {
+    background-color: #2d2d2d;
+    border-radius: 8px;
+    padding: 14px;
+    display: flex;
+    flex-direction: column;
+    transition: background-color 0.2s;
+}
+
+.playerItem:hover {
+    background-color: #333333;
+}
+
+.playerName {
+    font-weight: 600;
+    font-size: 17px;
+    color: #ffffff;
+    margin-bottom: 4px;
+}
+
+.playerRole {
+    color: #aaa;
+    font-size: 14px;
+}
+
+.playerItem.leader {
+    background-color: #395134;
+}
+
+/* Questions column styles */
+.questionsColumn {
+    display: flex;
+    flex-direction: column;
+}
+
+
+.questionConteols {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.questionInput {
+    background-color: #2d2d2d;
+    border: 1px solid #444;
+    border-radius: 8px;
+    padding: 12px 16px;
+    color: white;
+    font-size: 16px;
+    transition: all 0.2s;
+    outline: none;
+}
+
+.questionInput:focus {
+    border-color: #4a6cf7;
+    box-shadow: 0 0 0 2px rgba(74, 108, 247, 0.2);
+}
+
+/* Guess column styles */
+.guessColumn {
+    display: flex;
+    flex-direction: column;
+}
+
+
+
+.guessControls {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.guessInput {
+    background-color: #2d2d2d;
+    border: 1px solid #444;
+    border-radius: 8px;
+    padding: 12px 16px;
+    color: white;
+    font-size: 16px;
+    transition: all 0.2s;
+    outline: none;
+}
+
+.guessInput:focus {
+    border-color: #ff4d4d;
+    box-shadow: 0 0 0 2px rgba(255, 77, 77, 0.2);
+}

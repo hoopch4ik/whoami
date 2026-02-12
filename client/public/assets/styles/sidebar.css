@@ -1,0 +1,61 @@
+
+
+.sidebar {
+}
+
+.sidebarGame {
+    background-color: #252525;
+    border-radius: 10px;
+    padding: 22px;
+    flex: 1;
+    min-width: 300px;
+    border: 1px solid #333333;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    transition: transform 0.2s;
+}
+
+.sidebarGame:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+}
+
+.sidebarTitle {
+    font-size: 22px;
+    margin-bottom: 18px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #444444;
+    color: #e0e0e0;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+}
+
+.sidebarTitle::after {
+    content: '';
+    display: block;
+    width: 30px;
+    height: 3px;
+    background: linear-gradient(to right, #4a6cf7, #ff4d4d);
+    margin-left: 10px;
+    border-radius: 2px;
+}
+
+
+
+.sidebarContent {
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebarList {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    overflow-y: auto;
+    flex: 8;
+}
+
+.sidebarOtherContent {
+    flex: 2;
+}
